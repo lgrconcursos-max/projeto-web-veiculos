@@ -1,0 +1,9 @@
+Endpoints da API de Veículos:
+
+Listar todos: GET http://127.0.0.1:5000/veiculos
+
+Cadastrar novo: POST http://127.0.0.1:5000/veiculos
+
+Atualizar (ID 1): PUT http://127.0.0.1:5000/veiculos/1
+
+Excluir (ID 1): DELETE http://127.0.0.1:5000/veiculos/1
